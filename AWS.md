@@ -7,6 +7,8 @@ Let's see!
 
 # AWS
 
++ [10-Minute Tutorials by Amazon](https://aws.amazon.com/getting-started/tutorials/)
+
 ## EC2
 * [Sentdex - VPS with AWS EC2 and Python Intro to AWS](https://www.youtube.com/watch?v=Vm8ARd5SKLE)
 * Check out! **==>** [Amazon AWS Tutorial #1: Cloud Sysadmin - Your First EC2 Instance](https://www.youtube.com/watch?v=Xs0g_ZEv2bw)
@@ -21,5 +23,17 @@ Let's see!
 
 ## Lambda
 * (check out:) [Introduction (Getting started with AWS Lambda, part 1)](https://www.youtube.com/watch?v=fSUEk6iMW88&list=PLzvRQMJ9HDiSQMe68cti8cupI0mzLk1Gc)
+
+
+
+***
+
+# Snippets
+
++ `pwd` - lets you know where are you now.
++ `nano new_file.txt` - creates a new file and opens it for editing. If file already exists - opens for editing.
++ `mkdir new_directory_name` - makes new directory.
++ `EDITOR=nano crontab -e` - opens crontab for editing in nano.
++ `exit` (in CLI) - to exit the instance. Haven't tried yet.
 
 
