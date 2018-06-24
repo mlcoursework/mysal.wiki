@@ -1,0 +1,1 @@
+* Interesting, detailed and even makes you ponder a little: [Web Scraping Tutorial with Python: Tips and Tricks](https://hackernoon.com/web-scraping-tutorial-with-python-tips-and-tricks-db070e70e071)
