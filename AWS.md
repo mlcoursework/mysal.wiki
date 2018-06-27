@@ -13,6 +13,7 @@ Let's see!
 * [Sentdex - VPS with AWS EC2 and Python Intro to AWS](https://www.youtube.com/watch?v=Vm8ARd5SKLE)
 * Check out! **==>** [Amazon AWS Tutorial #1: Cloud Sysadmin - Your First EC2 Instance](https://www.youtube.com/watch?v=Xs0g_ZEv2bw)
 * Check out: EC2 + RDS in a project: [Setup Cloud-based Data Scraping for Free using AWS](https://medium.com/@raoshashank/free-cloud-based-data-scraping-using-aws-e111a950e6b5)
+* Check out: [linux academy - Launching and Using an EC2 Instance](https://www.youtube.com/watch?v=BCM9aaaWvR0)
 
 
 
