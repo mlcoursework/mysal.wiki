@@ -1,3 +1,2 @@
-* Measure temperature in cmd:
-
-  `vcgencmd measure_temp`
+* Measure temperature in cmd:<br>
+`vcgencmd measure_temp`
