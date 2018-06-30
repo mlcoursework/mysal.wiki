@@ -2,4 +2,6 @@
 
 ### np.where
 
-> df['category'] = np.where(df.length < 50, 'short', 'long')
+`df['category'] = np.where(df.length < 50, 'short', 'long')`
+
+[source](https://stackoverflow.com/a/51101534/5056689).
