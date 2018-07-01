@@ -1,6 +1,8 @@
 
 ***
 
+### Environment Variables
+
 Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](https://www.youtube.com/watch?v=5iWhQWVXosU)): 
 
 1. Navigate to home directory (just `cd` might work)
