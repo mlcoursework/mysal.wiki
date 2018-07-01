@@ -9,9 +9,8 @@ Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](h
    `export VAR_NAME="var_value"` (notice no spaces between = and "").
 4. save, etc.
 5. in a script, read/get the env variables:<br>
-   `import os
-
-    var_value = os.environ.get('VAR_NAME')`
+   `import os`
+    `var_value = os.environ.get('VAR_NAME')`
 
 
 ***
