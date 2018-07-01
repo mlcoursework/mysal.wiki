@@ -15,4 +15,5 @@ Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](h
     `var_value = os.environ.get('VAR_NAME')`
 
 
+It looks like you can create specific files per project/intended repo. Check out [hackernoon post](https://hackernoon.com/how-to-use-environment-variables-keep-your-secret-keys-safe-secure-8b1a7877d69c).
 ***
