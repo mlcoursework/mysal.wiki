@@ -3,5 +3,6 @@
 
 
 Installing pip3:
-curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py && python get-pip.py
+
+`curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py && python get-pip.py`
 ([source](https://github.com/urigoren/nlp_classification))
