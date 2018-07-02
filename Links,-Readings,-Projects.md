@@ -17,10 +17,10 @@ Author takes ratings of all Simpsons episodes. He assumes there is one watershed
 > + Repeat the above steps for a different threshold until you find the grouping which gives the greatest likelihood value.
 
 
-A commentator adds a valid point: 
-> Why not just pick the episode that maximizes the difference in means?
-
 Other things to keep in mind:
+
++ A commentator adds a valid point: 
+  > Why not just pick the episode that maximizes the difference in means?
 
 + **Survivorship Bias** ([wikipedia](https://en.wikipedia.org/wiki/Survivorship_bias)]):
 
@@ -30,3 +30,7 @@ Other things to keep in mind:
 
 
 + Keep in mind IMDB wasn't around / popular in the early seasons, so any ratings for early seasons were probably given in retrospect (excluding reruns). 
+
+
+
+***
