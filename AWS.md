@@ -36,5 +36,6 @@ Let's see!
 + `mkdir new_directory_name` - makes new directory.
 + `EDITOR=nano crontab -e` - opens crontab for editing in nano.
 + `exit` (in CLI) - to exit the instance. Haven't tried yet.
++ `ls -a` - like `ls` but also shows hidden files/folders.
 
 
