@@ -17,3 +17,16 @@ Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](h
 
 It looks like you can create specific files per project/intended repo. Check out [hackernoon post](https://hackernoon.com/how-to-use-environment-variables-keep-your-secret-keys-safe-secure-8b1a7877d69c).
 ***
+
+### Bash vs Shell
+
+> Bash ( bash ) is one of many available (yet the most commonly used) Unix shells. Bash stands for "Bourne Again SHell", and is a replacement/improvement of the original Bourne shell ( sh ). Shell scripting is scripting in any shell, whereas Bash scripting is scripting specifically for Bash.
+
+[source](https://www.quora.com/What-is-the-difference-between-Shell-scripting-and-Bash-Shell-scripting).
+
+Also read: https://stackoverflow.com/questions/5725296/difference-between-sh-and-bash
+
+
+
+
+***
