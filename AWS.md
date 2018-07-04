@@ -37,4 +37,4 @@ Let's see!
 + `EDITOR=nano crontab -e` - opens crontab for editing in nano.
 + `exit` (in CLI) - to exit the instance. Haven't tried yet.
 + `ls -a` - like `ls` but also shows hidden files/folders.
-+ `cd` sends you to the home folder. `cd ~/foldername` allows you do easily go to a folder under home. [more](https://unix.stackexchange.com/questions/84615/difference-between-cd-and-cd)
++ `cd` sends you to the home folder. `cd ~/foldername` allows you do easily go to a folder under home. [more](https://unix.stackexchange.com/questions/84615/difference-between-cd-and-cd).
