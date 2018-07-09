@@ -39,5 +39,5 @@ Let's see!
 + `exit` (in CLI) - to exit the instance. Haven't tried yet.
 + `ls -a` - like `ls` but also shows hidden files/folders.
 + `cd` sends you to the home folder. `cd ~/foldername` allows you do easily go to a folder under home. [more](https://unix.stackexchange.com/questions/84615/difference-between-cd-and-cd).
-+ `cd -` - go back one directory, not quite like `cd..` in windows cmd. More like 'the previous location you were at'
++ `cd -` - go back one directory, not quite like `cd..` in windows cmd. More like 'the previous location you were at', with history kept only one step back. So if you 'cd -' from a subfolder to a main folder, doing 'cd -' again will, apparently, bring you back to the sub folder.
 + `touch filename` - the equivalent of creating or opening a file and saving it without any change to the file contents. e.g. 'touch spam.txt'. multiple files: 'touch spam.txt ham.txt parrot/dead.png'.
