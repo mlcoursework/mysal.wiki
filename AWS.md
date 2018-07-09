@@ -34,6 +34,7 @@ Let's see!
 + `pwd` - lets you know where are you now.
 + `nano new_file.txt` - creates a new file and opens it for editing. If file already exists - opens for editing.
 + `mkdir new_directory_name` - makes new directory.
++ `rm filename/directory name` - remove (delete) file/directory.
 + `EDITOR=nano crontab -e` - opens crontab for editing in nano.
 + `exit` (in CLI) - to exit the instance. Haven't tried yet.
 + `ls -a` - like `ls` but also shows hidden files/folders.
