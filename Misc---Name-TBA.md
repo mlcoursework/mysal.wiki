@@ -33,6 +33,8 @@ Also read: https://stackoverflow.com/questions/5725296/difference-between-sh-and
 
 #### Launching Sublime from command-line
 
+So you could so `subl filename.txt` like you do `nano filename.txt`.
+
 + [Udacity](https://www.udacity.com/wiki/ud775/sublime)
 + [Video](https://www.youtube.com/watch?v=s_eFuGauy6k)
 
