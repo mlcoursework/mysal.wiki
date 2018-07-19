@@ -31,10 +31,17 @@ Also read: https://stackoverflow.com/questions/5725296/difference-between-sh-and
 
 ***
 
-### Launching Sublime from command-line
+#### Launching Sublime from command-line
 
 + [Udacity](https://www.udacity.com/wiki/ud775/sublime)
 + [Video](https://www.youtube.com/watch?v=s_eFuGauy6k)
 
 
 
+***
+
+### Tidbits
+
++ `ls` files of certain type: 'ls *.txt`
++ `ls` for filenames starting with X: `ls X*`.
++ `ls` for filenames containing certain string: `ls *xyz*` (can also use `*abc*xyz*.*` for example.)
