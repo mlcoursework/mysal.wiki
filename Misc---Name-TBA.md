@@ -9,7 +9,7 @@ Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](h
 2. Open the dot file where we set env variables: `nano .bash_profile`
 3. Add:<br>
    `export VAR_NAME="var_value"` (notice no spaces between = and "").
-4. save, etc.
+4. save, etc.<br>
 4.5. You might need to run `source ~/.bash_profile` to make the new env variable available.
 5. in a script, read/get the env variables:<br>
    `import os`<br>
