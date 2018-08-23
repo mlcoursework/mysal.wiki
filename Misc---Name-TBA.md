@@ -10,9 +10,13 @@ Hiding Passwords and Secret Keys in Environment Variables ([Corey Schafer vid](h
 3. Add:<br>
    `export VAR_NAME="var_value"` (notice no spaces between = and "").
 4. save, etc.
+4.5. You might need to run `source ~/.bash_profile` to make the new env variable available.
 5. in a script, read/get the env variables:<br>
    `import os`<br>
     `var_value = os.environ.get('VAR_NAME')`
+
+Note: you'll need to _restart_ any terminal sessions (e.g. Jupyter notebook) in order to make the env var available there. Restarting kernel would not be enough.
+
 
 
 It looks like you can create specific files per project/intended repo. Check out [hackernoon post](https://hackernoon.com/how-to-use-environment-variables-keep-your-secret-keys-safe-secure-8b1a7877d69c).
