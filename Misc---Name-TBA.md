@@ -33,6 +33,11 @@ Also read: https://stackoverflow.com/questions/5725296/difference-between-sh-and
 
 
 
+***
+
+#### Seeing all available environments<br>
+`conda info --envs`
+
 
 ***
 
