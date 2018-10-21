@@ -1,0 +1,2 @@
++ [Remove the legend on a matplotlib figure](https://stackoverflow.com/questions/5735208/remove-the-legend-on-a-matplotlib-figure):
+     `ax.legend().set_visible(False)`
