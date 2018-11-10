@@ -1,0 +1,1 @@
++ [`TYPEOF`](https://docs.snowflake.net/manuals/sql-reference/functions/typeof.html) and [`IS_<object_type>`](https://docs.snowflake.net/manuals/sql-reference/functions/is.html)
