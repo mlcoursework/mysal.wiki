@@ -23,6 +23,12 @@ Notes:
 It looks like you can create specific files per project/intended repo. Check out [hackernoon post](https://hackernoon.com/how-to-use-environment-variables-keep-your-secret-keys-safe-secure-8b1a7877d69c).
 ***
 
+### 'Refreshing' bash_profile
+
+`source ~/.bash_profile`
+
+***
+
 ### Bash vs Shell
 
 > Bash ( bash ) is one of many available (yet the most commonly used) Unix shells. Bash stands for "Bourne Again SHell", and is a replacement/improvement of the original Bourne shell ( sh ). Shell scripting is scripting in any shell, whereas Bash scripting is scripting specifically for Bash.
