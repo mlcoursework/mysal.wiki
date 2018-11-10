@@ -23,9 +23,11 @@ Notes:
 It looks like you can create specific files per project/intended repo. Check out [hackernoon post](https://hackernoon.com/how-to-use-environment-variables-keep-your-secret-keys-safe-secure-8b1a7877d69c).
 ***
 
-### 'Refreshing' bash_profile
+#### 'Refreshing' bash_profile
 
 `source ~/.bash_profile`
+
+[source](https://stackoverflow.com/a/32928990)
 
 ***
 
