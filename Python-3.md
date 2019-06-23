@@ -23,3 +23,17 @@ mergeed
 
 >>> {'a': 1, 'b': 3, 'd': 0}
 ```
+
+* Print and overwrite rows in Python 3
+
+```
+values = range(0, 100)
+for i in values:
+    print ("\rComplete: ", i, "%", end="")
+print ("\rComplete: 100%")
+```
+
+[source](https://stackoverflow.com/questions/11018188/python-print-using-carriage-return-and-comma-not-working\).
+
+
+and for notebooks specifically: [link](https://stackoverflow.com/a/45441505)
