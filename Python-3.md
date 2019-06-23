@@ -38,3 +38,8 @@ print ("\rComplete: 100%")
 
 
 and for notebooks specifically: [link](https://stackoverflow.com/a/45441505)
+
+
+---
+
+sort list by key: ```list.sort(key = len, reverse=True)```
