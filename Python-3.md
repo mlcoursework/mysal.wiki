@@ -33,7 +33,8 @@ for i in values:
 print ("\rComplete: 100%")
 ```
 
-[source](https://stackoverflow.com/questions/11018188/python-print-using-carriage-return-and-comma-not-working\).
+
+[source](https://stackoverflow.com/questions/11018188/python-print-using-carriage-return-and-comma-not-working).
 
 
 and for notebooks specifically: [link](https://stackoverflow.com/a/45441505)
