@@ -70,3 +70,31 @@ print(seen)
 ```
 
 ***
+
+useful:
+
+```
+a = "9"
+b = "b"
+
+a.isdigit() # True
+b.isalpha() # True
+
+# isinstance is also useful
+isinstance(a, str) # True 
+
+# Can check if an object is an instance of one of several things:
+c = 0.2
+isinstance(c, (int, float))
+
+# can also use with user defined classes.
+class Employee():
+  def __init__(self, name):
+    self.name = name
+
+david = Employee(name="David")
+
+isinstance(david, Employee) # True
+```
+
+***
