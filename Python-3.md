@@ -62,7 +62,7 @@ print(seen)
 ==> {5}
 seen.add(5)
 print(seen)
-==> {5}
+==> {5}      ## note 5 isn't added again
 seen.add(3)
 print(seen)
 ==> {3,5}
