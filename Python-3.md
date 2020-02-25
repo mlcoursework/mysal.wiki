@@ -55,8 +55,8 @@ Get current week of the year:
 ***
 
 `set()` is useful when you want to keep track what items you've already seen, but don't care about the counts or the order (for example, [this code exercise](https://www.codewars.com/kata/54d81488b981293527000c8f/solutions/python)). 
-
-`seen = set()
+```
+seen = set()
 seen.add(5)
 print(seen)
 ==> {5}
@@ -67,6 +67,6 @@ seen.add(3)
 print(seen)
 ==> {3,5}
 
-`
+```
 
 ***
