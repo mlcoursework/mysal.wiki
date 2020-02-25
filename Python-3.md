@@ -71,7 +71,7 @@ print(seen)
 
 ***
 
-useful:
+useful: `isdigit()`, `isalpha()`, `isinstance()`
 
 ```
 a = "9"
@@ -95,6 +95,18 @@ class Employee():
 david = Employee(name="David")
 
 isinstance(david, Employee) # True
+```
+
+***
+
+`ord()` and the inverse `chr()`:
+
+```
+ord("a")   # 97
+ord("A")   # 65
+
+chr(97)    # "a"
+chr(65)    # "A"
 ```
 
 ***
