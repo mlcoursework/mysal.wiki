@@ -113,7 +113,7 @@ chr(65)    # "A"
 
 Remove punctuation
 
-``
+```
 import string
 
 s = "hello world!"
