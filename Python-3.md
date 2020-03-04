@@ -125,3 +125,25 @@ print(s1) >>> "hello world"
 
 ***
 
+Difference between `continue` and `pass` in a for loop in python: ([source](https://stackoverflow.com/a/9484008))<br>
+`pass` simply does nothing, while `continue` goes on with the next loop iteration. 
+
+```
+a = [0, 1, 2]
+>>> for element in a:
+...     if not element:
+...         pass
+...     print element
+... 
+0
+1
+2
+>>> for element in a:
+...     if not element:
+...         continue
+...     print element
+... 
+1
+2
+```
+
