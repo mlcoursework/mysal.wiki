@@ -110,3 +110,15 @@ chr(65)    # "A"
 ```
 
 ***
+
+Remove punctuation
+
+``
+import string
+
+s = "hello world!"
+
+s1 = s.translate(str.maketrans('', '', string.punctuation))
+
+print(s1) >>> "hello world"
+```
