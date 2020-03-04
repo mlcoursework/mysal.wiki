@@ -147,3 +147,23 @@ a = [0, 1, 2]
 2
 ```
 
+***
+
+### add vs update in set operations in python
+
+[stackoverflow link](https://stackoverflow.com/a/28845328)
+
+> `set.add()` adds an individual element to the set.
+> In case of `set.update()`, you can pass multiple iterables to it and it will iterate all iterables and will include the individual elements in the set. Remember: It can accept only iterables. 
+
+
+
+
+```
+a = set()   
+
+a.add(1)  ## OK
+a.update([1]) ## OK
+
+a.add([1,2]) ## NOT OK
+a.update(1) ## NOT OK
