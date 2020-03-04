@@ -164,6 +164,9 @@ a = set()
 
 a.add(1)  ## OK
 a.update([1]) ## OK
+a.update([1,2]) ## OK
+
 
 a.add([1,2]) ## NOT OK
 a.update(1) ## NOT OK
+```
