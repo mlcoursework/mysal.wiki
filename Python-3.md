@@ -123,6 +123,12 @@ s1 = s.translate(str.maketrans('', '', string.punctuation))
 print(s1) >>> "hello world"
 ```
 
+Remove specific characters:
+```
+s = "Hello -_ world!"
+s.translate(None, "-_l") >>> 'Heo  word!'
+```
+
 ***
 
 Difference between `continue` and `pass` in a for loop in python: ([source](https://stackoverflow.com/a/9484008))<br>
