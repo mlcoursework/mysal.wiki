@@ -176,3 +176,31 @@ a.update([1,2]) ## OK
 a.add([1,2]) ## NOT OK
 a.update(1) ## NOT OK
 ```
+
+***
+
+If we want to only take elements from one list that correspond to a `True` in another list (used in my solution [here](https://www.codewars.com/kata/550f22f4d758534c1100025a)), there are a few options:
+
+```
+a = list("ball")
+b = [1,0,1,0]
+c = list(zip(a,b))
+[x[0] for x in c if x[1]==1]
+```
+
+or: [itertools.compress](https://docs.python.org/3/library/itertools.html#itertools.compress)
+
+```
+print(list(itertools.compress(a, b)))
+>>['b', 'l']
+```
+
+or:
+
+```
+a = [c for x,c in enumerate("ball") if b[x] == 1]
+```
+
+I also multiplied arrays in numpy and then took elements which are != 0.
+
+***
