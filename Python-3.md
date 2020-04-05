@@ -129,6 +129,15 @@ s = "Hello -_ world!"
 s.translate(None, "-_l") >>> 'Heo  word!'
 ```
 
+Translate with dict:
+```
+s = "some string"
+d = {"a":"à", "e":"è"} 
+t = str.maketrans(d)
+s.translate(t)
+
+>>> 'somè string'
+```
 ***
 
 Difference between `continue` and `pass` in a for loop in python: ([source](https://stackoverflow.com/a/9484008))<br>
