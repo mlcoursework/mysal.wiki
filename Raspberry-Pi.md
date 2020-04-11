@@ -2,3 +2,13 @@
 `vcgencmd measure_temp`
 
 * Video on PIR sensor - [link](https://youtu.be/dQY6hNA53oM?t=1m29s)
+
+---
+
+Attempting to set up web drivers:
+* [https://www.reddit.com/r/selenium/comments/djb6x1/headless_chromium_raspberry_pi/](https://www.reddit.com/r/selenium/comments/djb6x1/headless_chromium_raspberry_pi/)
+
+* [https://www.reddit.com/r/selenium/comments/7341wt/success_how_to_run_selenium_chrome_webdriver_on/](https://www.reddit.com/r/selenium/comments/7341wt/success_how_to_run_selenium_chrome_webdriver_on/)
+
+* [How do you get Selenium working on Raspberry Pi 3 Model B+ (Python)
+](https://www.raspberrypi.org/forums/viewtopic.php?t=252835)
