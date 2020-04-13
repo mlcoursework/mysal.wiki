@@ -12,3 +12,5 @@ Attempting to set up web drivers:
 
 * [How do you get Selenium working on Raspberry Pi 3 Model B+ (Python)
 ](https://www.raspberrypi.org/forums/viewtopic.php?t=252835)
+
+* Try this + how to set up virtual env: [link](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=258019&view=unread&sid=c63996b8d86958dfb501cf3e5b04e3e0#unread)
