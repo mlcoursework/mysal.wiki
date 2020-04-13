@@ -14,3 +14,6 @@ Attempting to set up web drivers:
 ](https://www.raspberrypi.org/forums/viewtopic.php?t=252835)
 
 * Try this + how to set up virtual env: [link](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=258019&view=unread&sid=c63996b8d86958dfb501cf3e5b04e3e0#unread)
+
+---
++ Twitter bot project - [reddit](https://www.reddit.com/r/raspberry_pi/comments/8425gk/i_made_a_twitter_bot_that_posts_a_timelapse_of/), [GitHub](https://github.com/alanhussey/golden-hour/tree/master/golden_hour)
