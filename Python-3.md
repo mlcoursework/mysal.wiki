@@ -213,3 +213,11 @@ a = [c for x,c in enumerate("ball") if b[x] == 1]
 I also multiplied arrays in numpy and then took elements which are != 0.
 
 ***
+
+Regex stuff: ([source](https://stackoverflow.com/a/51561220))
+
+```re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
+>>> 'Lol this is a test'
+```
+
+Explanation: The first argument r'[^a-z]' is the pattern that captures what will removed (here, by replacing it by an empty string ''). The square brackets are used to denote a category (the pattern will match anything in this category), the ^ is a "not" operator and the a-z denotes all the small caps alphabetiv characters. More information here:
