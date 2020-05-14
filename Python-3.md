@@ -214,6 +214,12 @@ I also multiplied arrays in numpy and then took elements which are != 0.
 
 ***
 
+### useful bumpy stuff
+- `numpy.nonzero` [link](https://numpy.org/devdocs/reference/generated/numpy.nonzero.html)
+
+
+***
+
 Regex stuff: ([source](https://stackoverflow.com/a/51561220))
 
 ```re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
