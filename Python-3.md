@@ -222,7 +222,8 @@ I also multiplied arrays in numpy and then took elements which are != 0.
 
 Regex stuff: ([source](https://stackoverflow.com/a/51561220))
 
-```re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
+```
+re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
 >>> 'Lol this is a test'
 ```
 
