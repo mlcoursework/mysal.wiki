@@ -21,3 +21,12 @@ git checkout newbranch
 ***
 
 
+Troubleshoot multiple accounts etc. Try these out:
+
+- [Accessing GitHub using two-factor authentication](https://help.github.com/en/github/authenticating-to-github/accessing-github-using-two-factor-authentication)
+- [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
+- [Connecting to GitHub with SSH](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
+- [push declined due to email privacy restrictions issue](https://stackoverflow.com/a/44099011)
+- [Setting your commit email address](https://help.github.com/en/github/setting-up-and-managing-your-github-user-account/setting-your-commit-email-address) and [this](https://help.github.com/en/github/setting-up-and-managing-your-github-user-account/setting-your-commit-email-address#setting-your-email-address-for-a-single-repository)
+
+
