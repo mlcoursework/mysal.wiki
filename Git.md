@@ -23,6 +23,7 @@ git checkout newbranch
 
 Troubleshoot multiple accounts etc. Try these out:
 
+- [my post on reddit](https://www.reddit.com/r/github/comments/gkxdmf/multiplie_usernames_messup/)
 - [Accessing GitHub using two-factor authentication](https://help.github.com/en/github/authenticating-to-github/accessing-github-using-two-factor-authentication)
 - [Creating a personal access token for the command line](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
 - [Connecting to GitHub with SSH](https://help.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh)
