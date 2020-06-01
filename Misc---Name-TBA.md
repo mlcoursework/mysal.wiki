@@ -65,3 +65,11 @@ So you could so `subl filename.txt` like you do `nano filename.txt`.
 + `ls` files of certain type: 'ls *.txt`
 + `ls` for filenames starting with X: `ls X*`.
 + `ls` for filenames containing certain string: `ls *xyz*` (can also use `*abc*xyz*.*` for example.)
+
+Navigating folders:
++ To navigate to your home directory, use "cd" or "cd ~"
++ To navigate up one directory level, use "cd .."
++ To navigate to the previous directory (or back), use "cd -"
++ To navigate into the root directory, use "cd /"
+
+[source](http://www.openforis.org/tools/sepal/tutorials/using-the-command-line.html)
