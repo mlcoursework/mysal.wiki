@@ -233,9 +233,8 @@ Explanation: The first argument r'[^a-z]' is the pattern that captures what will
 
 `Itertools.zip_longest()`
 
-from itertools import zip_longest 
-  
 ```  
+from itertools import zip_longest 
 x =[1, 2, 3, 4, 5, 6, 7] 
 y =[8, 9, 10] 
 z = list(zip_longest(x, y)) 
