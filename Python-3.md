@@ -228,3 +228,16 @@ re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
 ```
 
 Explanation: The first argument r'[^a-z]' is the pattern that captures what will removed (here, by replacing it by an empty string ''). The square brackets are used to denote a category (the pattern will match anything in this category), the ^ is a "not" operator and the a-z denotes all the small caps alphabetiv characters. More information here:
+
+***
+
+`Itertools.zip_longest()`
+
+from itertools import zip_longest 
+  
+```  
+x =[1, 2, 3, 4, 5, 6, 7] 
+y =[8, 9, 10] 
+z = list(zip_longest(x, y)) 
+>>> [(1, 8), (2, 9), (3, 10), (4, None), (5, None), (6, None), (7, None)]
+```
