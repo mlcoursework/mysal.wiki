@@ -229,6 +229,16 @@ re.sub(r'[^a-zA-Z ]', '', 'Lol !this *is* a3 -test\t12378')
 
 Explanation: The first argument r'[^a-z]' is the pattern that captures what will removed (here, by replacing it by an empty string ''). The square brackets are used to denote a category (the pattern will match anything in this category), the ^ is a "not" operator and the a-z denotes all the small caps alphabetiv characters. More information here:
 
+
+- Limit the length of a string
+
+e.g: You want to test whether a string is composed of between 1 and 10 letters from A to Z. [source](https://www.oreilly.com/library/view/regular-expressions-cookbook/9781449327453/ch04s09.html)
+
+`^[A-Z]{1,10}$`
+
+codewars exercise: [link](https://www.codewars.com/kata/56a3f08aa9a6cc9b75000023/solutions/python)
+
+
 ***
 
 `Itertools.zip_longest()`
