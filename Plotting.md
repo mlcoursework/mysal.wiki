@@ -1,3 +1,9 @@
++ **GREAT RESOURCE** [Plotting with Python: learn 80 plots STEP by STEP](https://www.kaggle.com/python10pm/plotting-with-python-learn-80-plots-step-by-step)
++ [Waffle charts in python!](https://github.com/gyli/PyWaffle)
++ [Scientific paper looking plots](https://github.com/garrettj403/SciencePlots)
++ [Rashka's gallery](https://github.com/rasbt/matplotlib-gallery)
++ [Corey Schafer matplotlib series](https://www.youtube.com/playlist?list=PL-osiE80TeTvipOqomVEeZ1HRrcEvtZB_)
+
 
 #### Legend(ary!)
 + [Remove the legend on a matplotlib figure](https://stackoverflow.com/questions/5735208/remove-the-legend-on-a-matplotlib-figure):<br>
