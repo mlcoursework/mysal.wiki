@@ -11,3 +11,6 @@
 
 [Docs](http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.melt.html)
 
+***
+
+You can use `pd.to_datetime('1999-06-01')` to get a date in a datetime format, no need to import datetime.
