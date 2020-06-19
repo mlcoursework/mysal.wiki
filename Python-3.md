@@ -250,3 +250,15 @@ y =[8, 9, 10]
 z = list(zip_longest(x, y)) 
 >>> [(1, 8), (2, 9), (3, 10), (4, None), (5, None), (6, None), (7, None)]
 ```
+
+
+***
+
+#### List comprehension with Enumerate
+
+e.g. reverse every second word in a sentence
+
+```
+words = sentence.split()
+return " ".join([x[::-1] if n%2==1 else x for n,x in enumerate(words)]) 
+```
